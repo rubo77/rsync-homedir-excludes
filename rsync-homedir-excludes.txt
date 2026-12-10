@@ -431,6 +431,12 @@ nohup.out
 .local/share/devin/cli/logs
 .config/Devin/logs/
 .config/Windsurf/logs/
+# Devin CLI runtime state - transient locks, spool files, daemon
+# socket and plugin cache (sessions.db + summaries must stay)
+.local/share/devin/cli/session_locks
+.local/share/devin/cli/daemon
+.local/share/devin/cli/plugins_cache
+.local/share/devin/cli/*_spool*
 
 # VirtualBox
 .config/VirtualBox/VBoxSVC.log*
